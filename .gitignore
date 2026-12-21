@@ -19,3 +19,6 @@ zabbix_profile/
 
 # Local configuration
 config.local.py
+
+!vpn-connectivity-checker/examples/sample_input.xlsx
+!vpn-connectivity-checker/examples/sample_output.xlsx
